@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Well control simulator</title>
+    <meta
+      name="description"
+      content="A first-person well control simulator on a jack-up rig. Take a kick, shut the well in and kill it. It runs in the browser, with nothing to install."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/public-IyfdsiXB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/public-CxZLeCYn.css">
+  </head>
+  <body>
+    <canvas id="view" tabindex="-1"></canvas>
+    <div id="hud"></div>
+    <div id="boot" role="status" hidden>
+      <p class="boot-title">Well control simulator</p>
+      <p class="boot-text">Rigging up. This takes a few seconds.</p>
+    </div>
+    <div id="over" class="door-layer" hidden></div>
+    <div id="door" class="door-layer door-first"></div>
+  </body>
+</html>
